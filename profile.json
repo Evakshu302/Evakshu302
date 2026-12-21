@@ -1,0 +1,75 @@
+{
+  "username": "Evakshu302",
+  "name": "Evakshu Pratap Singh",
+  "accent": "#d7ff3c",
+  "roles": ["3rd Year B.Tech IT Student", "MERN Stack Developer"],
+  "chips": ["@Evakshu302", "building MERN apps"],
+  "headlines": [
+    "Building full-stack MERN & Next.js apps.",
+    "3rd year B.Tech IT student from India.",
+    "Crafting PrepMate, SkillBridge & Fluxe."
+  ],
+  "about": "I'm a 3rd year B.Tech IT student in India focused on full-stack web development with React, Next.js, Node.js, Express, and MongoDB. I enjoy turning ideas into practical products, from interview prep and skill-sharing platforms to finance tracking tools.",
+  "now": "building PrepMate and leveling up in full-stack engineering.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/evakshu-pratap-singh",
+      "url": "https://www.linkedin.com/in/evakshu-pratap-singh-358959329/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@Evakshu302",
+      "url": "https://github.com/Evakshu302"
+    },
+    {
+      "kind": "website",
+      "label": "SkillBridge Live",
+      "handle": "skill-bridge.vercel.app",
+      "url": "https://skill-bridge-rosy-alpha.vercel.app"
+    }
+  ],
+  "work_subtitle": "featured repositories",
+  "projects": [
+    {
+      "repo": "PrepMate",
+      "description": "Full-stack MERN interview prep platform for DSA, CS subjects, and progress tracking.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "SkillBridge",
+      "description": "MERN platform connecting learners with projects, skills, freelance gigs, and jobs.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Finance-Management-Tracker",
+      "description": "Next.js and MongoDB finance tracker for budgets, spending, savings goals, and charts.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Weather-Application",
+      "description": "Real-time weather app with 7-day forecasts, an interactive map, and an AI assistant.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ],
+  "tools": [
+    "react",
+    "nextjs",
+    "nodejs",
+    "express",
+    "mongodb",
+    "ts",
+    "js",
+    "tailwind",
+    "cpp",
+    "py",
+    "git",
+    "vercel"
+  ]
+}
